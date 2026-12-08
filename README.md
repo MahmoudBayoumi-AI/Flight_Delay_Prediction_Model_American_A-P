@@ -35,6 +35,20 @@ flight and weather data. A classifier first predicts if the flight will be delay
 ## Result
 These are the original author's results, kept from notebook 12 as she published it. The flight and weather data were combined into a single data set and pre-processed to train a two-stage machine learning model that predicts flight arrival delay. Due to class imbalance, there was an inherent bias towards the majority class, ’Not Delayed’ flights (class 0). The data was sampled using SMOTE before classification to overcome the bias. Out of five different algorithms, the Random Forest classifier gave the best F1 score (0.78) and Recall (0.74) for the delayed flights. Subsequently, the Random Forest regressor was pipe-lined, giving MAE 7.178 minutes and RMSE 11.283 minutes with an R2 score of 0.977. In conclusion, the flight delay prediction was efficient, and the Machine Learning model exhibited good performance.
 
+## Results of my re-run
+
+Notebook 11, on the data I rebuilt. Test-set metrics for the arrival-delay regression, one row per regressor:
+
+| Regressor | RMSE | MAE | R2 |
+| --- | --- | --- | --- |
+| LinearRegression | 17.332083 | 11.737599 | 0.958269 |
+| DecisionTreeRegressor | 24.310961 | 16.232678 | 0.917897 |
+| GradientBoostingRegressor | 16.945249 | 11.476553 | 0.960111 |
+| RandomForestRegressor | 16.828067 | 11.599848 | 0.960661 |
+| ExtraTreesRegressor | 17.052848 | 11.717880 | 0.959603 |
+
+These come from a different dataset than the original author's, so they are not comparable with the figures in the Result section above.
+
 # Installation Requirements
 ## Environment
 It is recommended to have a Linux or macOS development environment for convenience, although the code runs on Windows 10. <br>
